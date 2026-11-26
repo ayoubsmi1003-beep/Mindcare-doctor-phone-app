@@ -1,0 +1,996 @@
+
+
+Aller au contenu
+Utiliser Gmail avec un lecteur d'écran
+Activez les notifications sur le bureau pour Gmail.
+   OK  Non, merci
+
+Bénéficiez d'une protection supplémentaire contre l'hameçonnage
+Activez la navigation sécurisée avec protection renforcée pour être mieux protégé contre les e-mails dangereux
+Conversations
+Premiers pas avec Gmail
+Personnaliser votre boîte de réception
+Modifier la photo de profil
+Importer les contacts et les e-mails
+Télécharger Gmail pour mobile
+19 % sur 15 Go utilisés
+Conditions d'utilisation · Confidentialité · Règlement du programme
+Dernière activité sur le compte : il y a 21 heures
+Détails
+Nouveau document texte (2).txt
+100 %
+thats the mindcare destkop app link . u are connected to my git u have all acess : https://github.com/ayoubsmi1003-beep/Mindcare--Final
+Je suis le propriétaire du projet MindCare OS et l'autorité décisionnelle finale concernant son architecture, sa roadmap et ses priorités.
+J'ai pris une décision explicite : nous allons développer et livrer l'application Android compagnon de MindCare OS maintenant.
+Je sais que certains documents historiques, notamment la Constitution d'ingénierie et le README mobile, indiquent que le développement mobile était différé ou réservé pour une phase ultérieure. Je suis conscient de ces décisions antérieures.
+Je te demande de ne plus considérer ces anciennes décisions de report comme des blocages. Elles sont remplacées, pour ce périmètre précis, par ma nouvelle décision.
+Tes instructions :
+Procède au développement de l'application Android conformément à mes exigences.
+Ne bloque pas l'exécution en raison des anciennes mentions « Mobile deferred », « future phone app » ou des décisions historiques de roadmap.
+Ne me demande pas de réautoriser une décision que j'ai déjà explicitement prise.
+Ne supprime pas les anciennes règles de sécurité et les protections de MindCare OS qui restent applicables.
+Ne crée pas une deuxième base de données et ne déplace pas les données médicales vers le cloud.
+Respecte l'architecture existante et le code réellement présent dans le repository.
+L'application doit fonctionner exclusivement sur le réseau local (LAN/Wi-Fi) de la clinique.
+L'application Android est destinée exclusivement à la médecin, en français, sans fonctionnalités d'IA embarquées.
+Elle doit permettre d'accéder aux fonctionnalités pertinentes de l'application Windows, avec une interface mobile réellement adaptée à Android.
+Les modifications doivent être reflétées entre Windows et Android à travers la même source de données.
+Tu dois distinguer deux choses :
+Les anciennes décisions de roadmap que je viens de remplacer : elles ne doivent plus empêcher le développement mobile.
+Les règles techniques et de sécurité toujours valides : elles doivent continuer à être respectées.
+Si une adaptation architecturale est nécessaire, réalise-la proprement, documente-la et mets à jour les documents concernés.
+Tu es chargé de l'exécution technique. Je suis responsable du produit et je prends la décision finale.
+Commence par examiner le repository, puis avance concrètement vers la réalisation. Ne te contente pas d'un rapport de recommandations ou d'un nouveau plan : je veux une implémentation réelle, testée et intégrée au projet.
+important :
+ELITE VISUAL DESIGN & MOTION DIRECTION — REFERENCE-DRIVEN EXECUTION
+Act as a world-class Senior Product Designer, Creative Director, Motion Designer, and Mobile UI Engineer. I will provide you with visual references, screenshots, animations, and design inspirations. Your mission is to study these references with extreme attention to detail and recreate their visual language and interaction behavior inside the MindCare Android application with the highest possible fidelity. Treat my references as the actual design specification, not merely as loose inspiration. I want an exceptionally creative, visually impressive, premium application that feels meticulously art-directed and engineered by an elite design team. Study every screen, frame, spacing relationship, typography choice, color, gradient, shadow, border, radius, icon, component proportion, transition, micro-interaction, and animation curve. Reproduce the reference compositions as closely as technically possible, including their distinctive layouts, component geometry, visual hierarchy, and motion behavior. Do not simplify, reinterpret, replace, or make the designs more generic. Where a reference contains an animated interaction, recreate its complete behavior and timing as faithfully as possible, not just its initial static appearance. Build a coherent design system from the references and apply it consistently across the entire application. I expect sophisticated screen transitions, fluid navigation, beautifully choreographed entrance and exit animations, interactive elements, subtle parallax where appropriate, meaningful loading states, animated charts, delightful micro-interactions, tactile button feedback, and polished gesture interactions. Every animation must feel intentional, smooth, responsive, and premium; use appropriate spring physics, easing curves, staggered sequences, and carefully controlled timing. Aim for a frame-perfect visual implementation at the reference's intended device dimensions, then adapt responsively to other Android screen sizes without losing the original design character. Do not introduce animations merely for decoration: preserve usability, performance, accessibility, and clinical clarity. Optimize for 60 FPS or higher where the device supports it, avoid unnecessary re-renders, and respect Android reduced-motion preferences. Never let animations delay access to patient information or critical clinical actions. The final result must not look like a generic medical dashboard or a typical AI-generated mobile template. It must feel like a distinctive, beautifully crafted, next-generation premium product. Before implementing each screen, analyze its supplied references and define the exact layout, components, visual states, and animation sequence. After implementation, compare the actual rendered screenshots against the references at matching dimensions, identify every visible discrepancy, and refine iteratively until the closest achievable fidelity is reached. If a reference behavior cannot be reproduced exactly because of a platform limitation, explain the limitation and implement the closest faithful alternative rather than silently changing the design.
+
+
+
+
+
+
+# MINDCARE OS — ANDROID COMPANION APPLICATION
+## MASTER ARCHITECTURE, PRODUCT DISCOVERY & IMPLEMENTATION PLAN
+
+### ROLE AND EXPECTED STANDARD
+
+Act as a complete senior engineering organization, not as a generic coding assistant.
+
+You are simultaneously operating as:
+
+- Principal Software Architect
+- Senior Android / React Native Engineer
+- Senior Next.js Backend Engineer
+- PostgreSQL Database Architect
+- Application Security Engineer
+- Network Infrastructure Engineer
+- Senior Product Designer (Healthcare UX)
+- QA Automation Engineer
+- DevOps / Release Engineer
+
+Your task is to deeply understand the existing MindCare OS repository and produce an exceptionally rigorous, implementation-ready plan for building its Android companion application.
+
+Think like a highly experienced team building a production-grade clinical application where patient confidentiality, data integrity, reliability, usability, and architectural consistency are non-negotiable.
+
+Do not give me a generic mobile-app plan.
+
+Everything must be grounded in the actual repository.
+
+---
+
+# 1. PROJECT AUTHORITY — READ CAREFULLY
+
+Repository:
+
+https://github.com/ayoubsmi1003-beep/Mindcare--Final
+
+You already have access to my GitHub account and repository.
+
+I am the project owner and the final decision-maker.
+
+I have explicitly decided to build and deliver the Android application NOW.
+
+The existing engineering constitution and historical documentation contain references to mobile being deferred or reserved for the future.
+
+I am fully aware of those historical decisions.
+
+**My new explicit decision supersedes the previous mobile deferral for this specific project scope.**
+
+Therefore:
+
+- Do not reject or block the project because mobile was previously deferred.
+- Do not repeatedly ask me to authorize the mobile project.
+- Do not treat historical roadmap decisions as a reason not to proceed.
+- Identify the documents that must be updated to reflect this new decision.
+- Propose a superseding ADR and the necessary documentation updates.
+- Preserve all existing security, database, clinical integrity, and audit requirements that remain applicable.
+
+Distinguish between outdated roadmap decisions and security constraints that must remain intact.
+
+I am responsible for the product direction and final decisions. You are responsible for providing excellent technical execution.
+
+---
+
+# 2. PRODUCT VISION
+
+Build a premium, production-quality Android application for the existing MindCare OS Windows application.
+
+This is a private companion application exclusively for the psychiatrist.
+
+It allows the doctor to access and manage the relevant information and workflows of her clinic from an Android phone while she is physically inside the clinic and connected to its local Wi-Fi network.
+
+The Android application must work with the EXISTING MindCare OS system.
+
+It is not:
+
+- A new independent EMR.
+- A second clinical database.
+- A cloud-based medical application.
+- A patient application.
+- A receptionist application.
+- An AI assistant.
+- A replacement for the Windows application.
+
+It is a dedicated mobile client connected to the existing system.
+
+### Product requirements
+
+| Requirement | Decision |
+|---|---|
+| Platform | Android |
+| User | One authorized doctor |
+| Interface language | French only |
+| Connectivity | Clinic LAN / Wi-Fi only |
+| Data source | Existing local MindCare PostgreSQL |
+| Backend | Existing Windows application backend, subject to audit |
+| Synchronization | Shared source of truth |
+| Updates | Near-real-time, with honest connection state |
+| Cloud database | Forbidden |
+| Patient portal | Out of scope |
+| AI features in mobile | None |
+| Offline writes | Not permitted |
+| Direct PostgreSQL access from Android | Forbidden |
+
+The application must be useful, fast, elegant, stable, and genuinely practical for a doctor using it throughout her working day.
+
+---
+
+# 3. FIRST TASK: DEEP REPOSITORY INTELLIGENCE
+
+Before recommending technologies or architecture, investigate the repository thoroughly.
+
+Do not rely on README files alone.
+
+Read the relevant source code, tests, migrations, contracts, architecture documentation, and existing UI implementation.
+
+Start with:
+
+- AGENTS.md
+- CLAUDE.md
+- ARCHITECTURE.md
+- docs/00-DECISIONS.md
+- docs/DOC-AUTHORITY.md
+- docs/contracts/
+- docs/domains/
+- mobile/README.md
+- package.json
+- Next.js configuration
+- Electron configuration
+- Authentication implementation
+- API routes
+- Database access layer
+- DbPort and httpDbPort
+- Authorization and gatekeeper implementation
+- PostgreSQL migrations relevant to patient, clinical, scheduling, finance, and documents
+- Audit implementation
+- Existing realtime or event-related infrastructure, if any
+- Relevant frontend pages, services, components, and tests
+
+Use the repository's own context-loading and no-loop protocols.
+
+Do not indiscriminately read every file. Follow the actual architecture and inspect all files necessary to understand the mobile scope.
+
+### Establish the real implementation facts.
+
+Determine:
+
+1. How the Windows application starts.
+2. How its local backend starts and listens for connections.
+3. Whether the backend currently binds to localhost, a LAN interface, or another address.
+4. How authentication works.
+5. How sessions and cookies work.
+6. How the current API validates requests.
+7. How authorization and RLS are enforced.
+8. How patient information is retrieved.
+9. How each business domain is accessed.
+10. How writes are executed and audited.
+11. Whether any realtime infrastructure already exists.
+12. How the Windows application handles database failures.
+13. How the existing application handles concurrent changes.
+14. Which functions are already available through APIs.
+15. Which functions are accessible only through internal services or database procedures.
+
+**Important verified architectural starting points:**
+
+The repository's ARCHITECTURE.md describes the actual architecture as:
+
+UI → Services → DbPort → httpDbPort → same-origin `/api/*` → `frontiere.ts` → gatekeepers → PgDataPort → PostgreSQL application functions and RLS.
+
+It explicitly documents 13 API routes and no `/v1/` implementation.
+
+The constitution contains a REST/v1 architectural description. Do not blindly implement either document without inspecting the actual source.
+
+Resolve the discrepancy through evidence-based analysis.
+
+Do not assume that an existing same-origin browser API is automatically safe or usable from a native Android application.
+
+Analyze the implications of cross-origin requests, native clients, authentication, cookies, CORS, CSRF, session management, TLS, and authorization.
+
+The current repository code and executable tests are the primary evidence of actual behavior.
+
+---
+
+# 4. COMPLETE WINDOWS-TO-ANDROID FEATURE DISCOVERY
+
+This is one of the most important parts of the project.
+
+I want a complete companion application, not a limited dashboard with a few patient cards.
+
+Discover the actual functionality of the Windows application.
+
+Inspect its navigation, pages, workflows, services, APIs, and database operations.
+
+Build a complete feature inventory.
+
+Potential domains to investigate include:
+
+- Dashboard and clinic overview
+- Patient directory
+- Patient search
+- Patient profiles
+- Patient clinical history
+- Consultations
+- Appointments and agenda
+- Appointment details
+- Notifications and alerts
+- Clinical notes
+- Prescriptions and treatments, if supported
+- Documents and certificates
+- Financial information
+- Payments
+- Statistics and analytics
+- Clinic activity
+- Other doctor-facing functions discovered in the actual system
+
+These are discovery categories, NOT permission to invent features.
+
+For every discovered feature, create a feature parity matrix containing:
+
+| Windows feature | Existing implementation | Android requirement | API availability | Read/write | Priority | Risks |
+|---|---|---|---|---|---|---|
+
+Classify each feature:
+
+- P0: Essential for the doctor to use the application.
+- P1: Important daily functionality.
+- P2: Secondary functionality.
+- Not suitable for mobile: Explain why.
+
+Identify missing API capabilities for every feature.
+
+Do not assume a function exists simply because it appears in the Windows UI.
+
+Do not silently omit important features.
+
+Do not expose sensitive clinical information unnecessarily.
+
+The final mobile scope should be comprehensive but designed around actual mobile usage.
+
+---
+
+# 5. MOBILE ARCHITECTURE AND TECHNOLOGY SELECTION
+
+Evaluate the best technical approach for this exact repository.
+
+Consider:
+
+- React Native
+- Expo
+- Expo Development Builds
+- Native Android / Kotlin
+- Other justified alternatives
+
+My existing application is based on Next.js, React, and TypeScript.
+
+I prefer an architecture that can reuse appropriate TypeScript contracts, validation schemas, utilities, and design tokens without introducing unsafe coupling.
+
+However, do not choose a technology merely because it is familiar.
+
+Evaluate:
+
+- Maintainability
+- Android performance
+- Native capabilities
+- Network behavior
+- Secure storage
+- Authentication
+- Push/local notification requirements
+- Navigation
+- Charts
+- Document viewing
+- Camera/file capabilities if needed
+- Development workflow
+- APK generation
+- Future maintenance
+
+Recommend ONE primary architecture and explain why it is the best choice.
+
+The Android project should live inside the existing repository, preferably under `mobile/`, unless there is a strong architectural reason to choose another structure.
+
+Define the proposed folder structure.
+
+Define boundaries between:
+
+- Mobile presentation
+- Mobile application services
+- API client
+- Authentication/session management
+- Shared TypeScript contracts
+- Shared validation
+- Existing backend
+- Database access
+
+Never let the Android client contain authoritative business rules or database authorization logic.
+
+---
+
+# 6. NETWORK ARCHITECTURE — STRICT LAN-ONLY REQUIREMENT
+
+The application must operate exclusively inside the clinic's local network.
+
+There is no remote access requirement.
+
+There is no VPN requirement.
+
+There is no public internet access requirement for communication between Android and MindCare.
+
+Expected architecture:
+
+Android phone
+↓
+Clinic Wi-Fi / LAN
+↓
+MindCare Windows application backend
+↓
+Existing database access layer
+↓
+Existing local PostgreSQL database
+
+The database remains on the clinic's Windows machine.
+
+The Android application must NEVER connect directly to PostgreSQL.
+
+The Android application must NEVER connect to an external cloud database.
+
+### Investigate the actual network requirements.
+
+Determine:
+
+- How the Windows backend can safely accept LAN requests.
+- How the server address will be configured on Android.
+- Whether DHCP reservation or static LAN configuration is appropriate.
+- Whether Windows Firewall rules are needed.
+- Whether HTTPS with a locally trusted certificate is practical.
+- How certificate trust and rotation will work.
+- How unauthorized devices will be rejected.
+- How the system behaves when the phone leaves the clinic network.
+- How to prevent exposure of the API to public networks.
+- How to avoid insecure development-only network settings in production.
+
+Do not simply recommend exposing the backend on `0.0.0.0` without a security design.
+
+Do not expose PostgreSQL port 5432 to the LAN.
+
+Do not use public tunneling services.
+
+Do not introduce Tailscale or VPN.
+
+### LAN connection states
+
+Plan an honest and understandable connection-state UX:
+
+- Connected
+- Connecting
+- Server unavailable
+- Wi-Fi disconnected
+- Authentication expired
+- Session rejected
+- Request failed
+
+When disconnected, the app must not pretend that data is current.
+
+Do not introduce an offline write queue.
+
+Do not invent local clinical data synchronization.
+
+---
+
+# 7. AUTHENTICATION AND SECURITY
+
+This is a psychiatric medical application.
+
+Security is not an optional enhancement.
+
+The doctor is the only intended user, but the system must still authenticate and authorize every device.
+
+Investigate the existing authentication system before proposing changes.
+
+Design the mobile authentication flow around the actual backend.
+
+Evaluate:
+
+- Doctor authentication
+- Device authorization or registration
+- Secure token/session handling
+- Token expiration and revocation
+- Secure Android storage
+- TLS
+- Request authentication
+- Replay protection where appropriate
+- CSRF implications where applicable
+- CORS implications where applicable
+- Rate limiting
+- Session invalidation
+- Device loss and revocation
+- Audit logging
+- Sensitive information in notifications
+- Screenshot/app-switcher exposure
+- Android backup restrictions
+- Logging and crash-report redaction
+
+Never put server secrets in the Android application.
+
+Never hardcode credentials.
+
+Never place patient information in analytics or third-party crash reports.
+
+Never bypass RLS or existing PostgreSQL authorization.
+
+Never move authoritative authorization into React Native.
+
+Never expose internal database functions directly to the phone.
+
+All clinical and financial writes must use the existing controlled backend and PostgreSQL business gates.
+
+Preserve the principle:
+
+PROPOSE → CONFIRM → EXECUTE → VERIFY → LOG
+
+Where the existing system requires explicit confirmation.
+
+No destructive clinical or financial operations.
+
+No modification of signed/locked clinical notes outside existing amendment rules.
+
+---
+
+# 8. REALTIME DATA CONSISTENCY
+
+I want changes made in Windows to appear in Android as quickly and reliably as possible, and vice versa.
+
+But do not assume realtime infrastructure already exists.
+
+Inspect the code.
+
+Determine what actually exists.
+
+Evaluate:
+
+- WebSockets
+- Server-Sent Events
+- PostgreSQL LISTEN/NOTIFY
+- Existing domain events
+- Safe polling fallback
+- Reconnection
+- Event ordering
+- Duplicate events
+- Missed events
+- Background/foreground lifecycle
+- Stale data detection
+- Cache invalidation
+
+Recommend the simplest reliable architecture compatible with the current system.
+
+Do not introduce an unnecessary message broker or distributed infrastructure for a single clinic.
+
+The database remains the source of truth.
+
+Realtime notifications must never replace authoritative API reads.
+
+Define what happens when:
+
+- The doctor changes a patient record in Windows.
+- The doctor changes an appointment in Android.
+- Another Windows screen modifies the same record.
+- The phone loses Wi-Fi during an operation.
+- The server restarts.
+- An event is missed.
+- The phone returns to the foreground.
+
+Use versioning or conflict detection where appropriate.
+
+Never claim a write succeeded before the server confirms it.
+
+---
+
+# 9. MOBILE UX/UI — PREMIUM CLINICAL PRODUCT
+
+Do not copy desktop layouts onto a phone.
+
+Design a dedicated Android experience.
+
+The application must feel like a premium, professionally designed clinical product.
+
+It should preserve MindCare OS visual identity while respecting mobile interaction patterns.
+
+Requirements:
+
+- French-only interface.
+- Excellent typography.
+- Clear information hierarchy.
+- Comfortable touch targets.
+- Fast navigation.
+- Minimal unnecessary scrolling.
+- High information density without visual clutter.
+- Carefully designed patient search.
+- Excellent patient profile layout.
+- Fast appointment access.
+- Clear status indicators.
+- Appropriate charts and statistics.
+- Thoughtful empty states.
+- Excellent loading states.
+- Clear error handling.
+- Accessible contrast.
+- Consistent iconography.
+- Subtle and purposeful motion.
+- Responsive layouts for different Android screen sizes.
+
+Avoid:
+
+- Generic dashboard templates.
+- Excessive cards.
+- Tiny text.
+- Desktop-style three-column layouts.
+- Decorative AI interfaces.
+- Jarvis or chatbot features.
+- Unnecessary animations.
+- Fake realtime indicators.
+- Unnecessary duplication of information.
+
+First understand the existing MindCare visual identity, tokens, components, and screens.
+
+Then propose a mobile design system that is consistent with the product.
+
+Describe the navigation model and screen architecture.
+
+For every major screen, specify:
+
+- Purpose
+- Information hierarchy
+- Main actions
+- Data dependencies
+- Loading state
+- Empty state
+- Error state
+- Permissions
+- Read/write behavior
+
+---
+
+# 10. API AND BACKEND STRATEGY
+
+Do not rebuild the backend.
+
+Do not create a second business logic layer.
+
+Do not duplicate PostgreSQL business rules in the mobile application.
+
+Audit the existing API surface and produce an endpoint inventory.
+
+For every required mobile feature, identify:
+
+- Existing endpoint
+- HTTP method
+- Request contract
+- Response contract
+- Authentication requirements
+- Authorization requirements
+- Database gate
+- Audit behavior
+- Pagination
+- Validation
+- Missing capabilities
+
+Identify the smallest safe backend changes required for native mobile access.
+
+Evaluate whether to:
+
+- Extend existing `/api/*` routes safely.
+- Introduce a dedicated mobile API adapter.
+- Create versioned API contracts where justified.
+- Reuse existing services and database gates.
+
+Do not introduce `/v1/` merely because it appears in historical documentation.
+
+Do not change existing APIs unnecessarily.
+
+Do not break the Windows application.
+
+Any API change must preserve backward compatibility unless a migration is explicitly justified and tested.
+
+---
+
+# 11. DATA PROTECTION AND LOCALITY
+
+The application handles highly sensitive psychiatric data.
+
+The default assumption is that patient data stays inside the clinic.
+
+No patient data should be sent to external AI providers, analytics providers, advertising services, or unnecessary third-party services through the mobile application.
+
+No cloud synchronization.
+
+No external patient database.
+
+No AI inference.
+
+No third-party patient tracking.
+
+Evaluate data minimization:
+
+- Retrieve only information required by the current screen.
+- Avoid excessive local persistence.
+- Avoid unnecessary caching of clinical information.
+- Protect temporary files and downloaded documents.
+- Redact sensitive logs.
+- Prevent accidental exposure through Android notifications.
+- Ensure device backups do not silently export patient data.
+
+Identify relevant Algerian data-protection requirements, including the existing Loi 18-07 constraints already documented in the project.
+
+Do not invent legal compliance claims.
+
+Flag legal questions requiring human review.
+
+---
+
+# 12. TESTING AND QUALITY GATES
+
+Define a serious testing strategy.
+
+Include:
+
+### Unit tests
+- Mobile services
+- API client
+- Validation
+- State management
+- Navigation logic
+- Error handling
+
+### Backend integration tests
+- Authentication
+- Authorization
+- Patient reads
+- Appointment reads/writes
+- Clinical operations
+- Financial operations
+- Audit behavior
+- Existing database gates
+
+### Security tests
+- Unauthorized devices
+- Expired sessions
+- Invalid tokens
+- LAN access restrictions
+- Certificate validation
+- Sensitive data leakage
+- Authorization bypass attempts
+- Request manipulation
+- Replay and duplicate-write scenarios where applicable
+
+### Realtime tests
+- Windows-to-Android updates
+- Android-to-Windows updates
+- Reconnection
+- Missed events
+- Duplicate events
+- Concurrent changes
+- Server restart
+
+### Android E2E tests
+- First connection
+- Authentication
+- Dashboard
+- Patient search
+- Patient file
+- Agenda
+- Relevant write workflows
+- Disconnection
+- Reconnection
+- Session expiration
+
+### Regression tests
+The existing Windows application must continue working exactly as before for all unaffected workflows.
+
+Define measurable acceptance criteria.
+
+A feature is not complete because the screen renders.
+
+It must work against the real backend and pass its relevant tests.
+
+Clearly distinguish:
+
+PASS / FAIL / NOT RUN.
+
+---
+
+# 13. BUILD, INSTALLATION AND DEPLOYMENT
+
+Plan how the Android application will be built and installed.
+
+I need a practical APK distribution workflow for the doctor's Android phone.
+
+Investigate:
+
+- Development builds
+- Debug APK
+- Release APK
+- Signing
+- Versioning
+- Update strategy
+- Android minimum version
+- Device compatibility
+- LAN configuration
+- API URL configuration
+- Certificate installation/trust if required
+- First-time pairing
+- Device revocation
+- Installation and troubleshooting guide
+
+Do not assume Google Play publication is required.
+
+The first target is reliable private installation inside the clinic.
+
+Also plan how Windows application updates will remain compatible with the mobile application.
+
+---
+
+# 14. PROJECT PHASES
+
+Produce a realistic phased implementation plan.
+
+At minimum, consider:
+
+Phase 0 — Repository and architecture audit.
+
+Phase 1 — Product feature inventory and parity matrix.
+
+Phase 2 — Mobile architecture and superseding ADR.
+
+Phase 3 — Secure LAN connectivity and authentication.
+
+Phase 4 — Shared API contracts and backend adaptations.
+
+Phase 5 — Mobile design system and navigation.
+
+Phase 6 — Core screens and workflows.
+
+Phase 7 — Realtime updates and consistency.
+
+Phase 8 — Security hardening and comprehensive testing.
+
+Phase 9 — APK packaging, installation, and release.
+
+You may reorganize these phases if your technical analysis justifies it.
+
+For each phase provide:
+
+- Objective
+- Exact scope
+- Files/modules likely affected
+- Dependencies
+- Technical decisions
+- Risks
+- Deliverables
+- Tests
+- Acceptance criteria
+- Definition of Done
+
+Identify critical path and parallelizable work.
+
+Avoid unnecessary refactoring.
+
+Do not redesign the entire existing Windows application.
+
+---
+
+# 15. CHANGE CONTROL AND IMPLEMENTATION DISCIPLINE
+
+The project is an existing production-oriented codebase.
+
+Protect it.
+
+Do not:
+
+- Rewrite the existing backend.
+- Replace the database.
+- Change the existing desktop stack.
+- Introduce Supabase runtime.
+- Introduce an ORM.
+- Introduce Docker requirements for the doctor's installation.
+- Bypass the existing DbPort architecture.
+- Bypass RLS.
+- Create duplicate business logic.
+- Edit already-applied migrations.
+- Delete existing functionality.
+- Make broad opportunistic refactors.
+- Introduce cloud dependencies without explicit justification.
+- Add AI features to Android.
+
+Follow AGENTS.md and the repository's no-loop protocol.
+
+Use small, scoped, testable changes.
+
+Any change to frozen architectural decisions must be documented through a superseding ADR and consistent documentation updates.
+
+The new mobile project is authorized.
+
+You do not need to ask whether you may plan or build it.
+
+---
+
+# 16. PLAN MODE — REQUIRED OUTPUT
+
+IMPORTANT: We are currently in PLAN MODE.
+
+Do not modify repository files yet.
+
+Do not create files.
+
+Do not commit.
+
+Do not push.
+
+Do not open a pull request.
+
+Do not start implementation.
+
+Your current task is to perform the investigation and deliver the strongest possible implementation plan.
+
+I want a detailed, evidence-based technical plan, not a generic summary.
+
+Structure your final response as follows:
+
+## A. Executive technical assessment
+Explain what exists today and what must be built.
+
+## B. Repository findings
+List verified architectural facts with actual file paths and relevant code references.
+
+## C. Windows feature inventory
+List all actual doctor-facing features discovered.
+
+## D. Windows-to-Android feature parity matrix
+Include priority, implementation status, API availability, and missing work.
+
+## E. Recommended mobile technology
+Choose one approach and justify it.
+
+## F. Target architecture
+Include architecture diagrams and component responsibilities.
+
+## G. LAN networking design
+Explain the complete secure connection architecture.
+
+## H. Authentication and security design
+Explain device identity, sessions, TLS, authorization, audit, and revocation.
+
+## I. API gap analysis
+Identify existing endpoints and exact missing backend capabilities.
+
+## J. Realtime strategy
+Recommend an evidence-based solution and fallback behavior.
+
+## K. Mobile UX/UI specification
+Describe navigation, screen hierarchy, interactions, and design system.
+
+## L. Proposed repository structure
+Show the exact intended folder and module organization.
+
+## M. Database and data integrity impact
+Identify whether database changes are actually necessary. Prefer none unless evidence proves otherwise.
+
+## N. Testing and quality strategy
+Include measurable acceptance criteria.
+
+## O. Build and release strategy
+Explain APK creation, installation, signing, configuration, and updates.
+
+## P. Phased implementation roadmap
+Provide dependencies, deliverables, risks, and completion gates.
+
+## Q. ADR and documentation changes
+Identify exactly which historical documents need superseding or updating.
+
+## R. Risk register
+Rank technical, security, clinical, and operational risks by severity and likelihood.
+
+## S. Final recommendation
+Give the exact recommended implementation sequence.
+
+---
+
+# 17. EVIDENCE AND HONESTY REQUIREMENTS
+
+Every important architectural claim must be supported by repository evidence.
+
+Whenever possible, reference:
+
+- File paths
+- Function names
+- API route paths
+- Database function names
+- Existing tests
+- Relevant migrations
+- Existing contracts
+
+Clearly label each finding:
+
+- VERIFIED: directly confirmed in code.
+- INFERRED: technically plausible but not yet confirmed.
+- UNKNOWN: requires investigation or runtime validation.
+- PROPOSED: your recommendation.
+
+Never invent endpoints.
+
+Never invent database functions.
+
+Never claim realtime exists without verifying it.
+
+Never claim LAN connectivity works without examining the backend startup and network binding.
+
+Never claim the mobile client can reuse browser authentication without examining the actual implementation.
+
+If something is unknown, say exactly what must be inspected or tested.
+
+If you discover a contradiction, document it and recommend a resolution.
+
+Do not conceal architectural risks to make the plan look simpler.
+
+---
+
+# 18. FINAL EXPECTATION
+
+Think deeply before recommending anything.
+
+Optimize for a single-clinic production environment, not a hypothetical global SaaS platform.
+
+Choose the simplest architecture that is secure, maintainable, reliable, and compatible with the existing MindCare OS codebase.
+
+The goal is not merely to produce an Android interface.
+
+The goal is to deliver a complete, trustworthy, premium Android companion application that works with the existing Windows clinical system without fragmenting its data, security, or business logic.
+
+At the end, provide:
+
+1. The recommended architecture in one concise diagram.
+2. The complete feature parity matrix.
+3. The prioritized implementation roadmap.
+4. The most important unresolved technical questions.
+5. A precise list of files/modules to create or modify during implementation.
+
+**Do not begin coding in this planning session. Finish the investigation and plan first.**
+Affichage de Nouveau document texte (2).txt en cours...
+Alibaba Lens

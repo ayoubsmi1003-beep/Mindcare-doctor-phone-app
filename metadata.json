@@ -1,0 +1,6 @@
+{
+  "name": "MindCare",
+  "description": "Compagnon mobile LAN sécurisé pour le cabinet de psychiatrie MindCare OS",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

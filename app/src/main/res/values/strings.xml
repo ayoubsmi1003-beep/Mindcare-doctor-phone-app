@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MindCare</string>
+    <string name="clinic_notification_channel">Alertes du cabinet</string>
+</resources>
